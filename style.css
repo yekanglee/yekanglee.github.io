@@ -22,9 +22,11 @@ section { margin-top: 44px; }
 h2 { margin-bottom: 10px; font-size: 22px; font-weight: 400; }
 article { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 28px; align-items: center; margin-top: 30px; }
 h3 { font-size: 16px; font-weight: 700; line-height: 1.35; }
+.site img { border: 1px solid #ddd; }
 .about { margin-top: 8px; }
 ul { list-style: none; }
 li { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 16px; margin-top: 7px; }
+.plain li { display: block; }
 li span { color: var(--muted); white-space: nowrap; }
 
 @media (max-width: 600px) {
