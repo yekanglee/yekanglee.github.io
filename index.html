@@ -10,116 +10,77 @@
 <meta property="og:description" content="Ph.D. student at KAIST. Domain adaptation, continual learning and federated learning.">
 <meta property="og:url" content="https://yekanglee.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f3a8a'/%3E%3Cpath d='M6 11h20M6 21h20' stroke='white' stroke-width='4'/%3E%3Cpath d='M11 21l8-10' stroke='%23ff9b7d' stroke-width='3'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/lato-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="page">
 
 <header>
   <div>
     <h1>Yekang Lee</h1>
-    <p class="muted">Ph.D. student in Electrical Engineering, KAIST</p>
-    <p class="intro">I am a member of the <a href="https://siit.kaist.ac.kr/">SIIT Lab</a>, advised by Junmo Kim. I study how models keep learning when their data and environment change. My work covers unsupervised domain adaptation and generalization, continual and online learning, imitation learning, and federated learning after deployment.</p>
-    <p>Outside my Ph.D., I run <a href="https://reout.io">reout</a>, a quantitative trading firm, and <a href="https://priorcase.com">priorcase</a>, a search engine for past market situations.</p>
-    <ul class="links">
-      <li><a href="mailto:askhow@kaist.ac.kr">Email</a></li>
-      <li><a href="https://github.com/yekanglee">GitHub</a></li>
-      <!-- <li><a href="https://scholar.google.com/citations?user=ID">Google Scholar</a></li> -->
-      <!-- <li><a href="https://www.linkedin.com/in/ID">LinkedIn</a></li> -->
-      <!-- <li><a href="cv.pdf">CV</a></li> -->
-    </ul>
+    <p>I am a Ph.D. student in Electrical Engineering at <a href="https://www.kaist.ac.kr/en/">KAIST</a>, where I work in the <a href="https://siit.kaist.ac.kr/">SIIT Lab</a> with Junmo Kim. I study how models keep learning when their data and environment change.</p>
+    <p>I am also the founder of <a href="https://reout.io">reout</a>, a quantitative trading firm, and <a href="https://priorcase.com">priorcase</a>, a search engine for past market situations. Before that, I led the AI team at Mofl and was a researcher at Kyung Hee University.</p>
+    <p class="links"><a href="mailto:askhow@kaist.ac.kr">Email</a> / <a href="https://github.com/yekanglee">GitHub</a></p>
+    <!-- Add to the line above when ready: / <a href="cv.pdf">CV</a> / <a href="SCHOLAR">Scholar</a> / <a href="LINKEDIN">LinkedIn</a> -->
   </div>
-  <!-- <img class="photo" src="images/profile.jpg" alt="Portrait of Yekang Lee"> -->
+  <img class="photo" src="images/profile.jpg" width="600" height="600" alt="Yekang Lee">
 </header>
-
-<figure>
-  <div class="lanes"><canvas id="lanes" role="img" aria-label="Animation over time. A server keeps training and publishes releases. Four devices exchange small updates with it and install each release at their own pace."></canvas></div>
-  <figcaption>From my work on federated adaptation. A server publishes releases while devices exchange small updates with it. A lane turns pale while its device still runs an older release.</figcaption>
-</figure>
 
 <main>
 <section>
-  <h2>Publications</h2>
-  <!-- Copy one <article> for every paper. -->
+  <h2>Research</h2>
+  <p>I work on domain adaptation and generalization, continual and online learning, imitation learning, and federated learning.</p>
   <article>
     <div class="thumb"><img src="images/dfa-msa.png" width="1525" height="857" alt="A server that trains all layers and clients that train only small modules."></div>
     <div>
       <h3>Deployment-Aware Federated Adaptation for AI Service Lifecycles</h3>
-      <p class="muted"><strong>Yekang Lee</strong>, Junmo Kim, Minseok Choi</p>
-      <p class="muted">Preprint, 2026</p>
+      <p><strong>Yekang Lee</strong>, Junmo Kim, Minseok Choi</p>
+      <p><em>Preprint, 2026</em></p>
+      <p class="about">A provider keeps training and releasing a model while every device adapts a small module on the release it runs. Our pretraining prepares the model for modules that arrive late.</p>
     </div>
   </article>
   <article>
-    <a class="thumb" href="https://doi.org/10.1109/WACV.2019.00133"><img src="images/wacv-2019.jpg" width="965" height="409" loading="lazy" alt="A living room photo in which objects of different sizes are recognized at different network depths."></a>
+    <div class="thumb"><img src="images/wacv-2019.jpg" width="965" height="409" alt="A living room photo in which objects of different sizes are recognized at different network depths."></div>
     <div>
       <h3><a href="https://doi.org/10.1109/WACV.2019.00133">Learning Receptive Field Size by Learning Filter Size</a></h3>
-      <p class="muted"><strong>Yekang Lee</strong>, Heechul Jung, Dongyoon Han, Kyungsu Kim, Junmo Kim</p>
-      <p class="muted">WACV 2019</p>
-      <ul class="links">
-        <li><a href="https://doi.org/10.1109/WACV.2019.00133">Paper</a></li>
-      </ul>
+      <p><strong>Yekang Lee</strong>, Heechul Jung, Dongyoon Han, Kyungsu Kim, Junmo Kim</p>
+      <p><em>WACV, 2019</em></p>
+      <p><a href="https://doi.org/10.1109/WACV.2019.00133">paper</a></p>
+      <p class="about">A differentiable mask lets a convolutional network learn the sizes of its filters together with its weights.</p>
     </div>
   </article>
   <article>
-    <a class="thumb" href="https://doi.org/10.1137/16M1078653"><img src="images/siims-2017.png" width="577" height="392" loading="lazy" alt="Two photos next to their segmentation into six colored regions."></a>
+    <div class="thumb"><img src="images/siims-2017.png" width="577" height="392" alt="Two photos next to their segmentation into six colored regions."></div>
     <div>
       <h3><a href="https://doi.org/10.1137/16M1078653">Sequential Convex Programming for Computing Information-Theoretic Minimal Partitions: Nonconvex Nonsmooth Optimization</a></h3>
-      <p class="muted">Youngwook Kee, <strong>Yekang Lee</strong>, Mohamed Souiai, Daniel Cremers, Junmo Kim</p>
-      <p class="muted">SIAM Journal on Imaging Sciences, 2017</p>
-      <ul class="links">
-        <li><a href="https://doi.org/10.1137/16M1078653">Paper</a></li>
-      </ul>
+      <p>Youngwook Kee, <strong>Yekang Lee</strong>, Mohamed Souiai, Daniel Cremers, Junmo Kim</p>
+      <p><em>SIAM Journal on Imaging Sciences, 2017</em></p>
+      <p><a href="https://doi.org/10.1137/16M1078653">paper</a></p>
+      <p class="about">Image segmentation without labels, posed as maximizing mutual information and solved as a sequence of convex problems.</p>
     </div>
   </article>
 </section>
 
 <section>
   <h2>Experience</h2>
-  <ul class="rows">
-    <li>
-      <span class="muted">2026 – present</span>
-      <div><h3>Founder and quant researcher<span>, <a href="https://reout.io">reout</a></span></h3><p class="muted">A fully automated trading strategy for digital-asset futures, driven by a self-supervised model that retrieves similar past market regimes. Its live record is public.</p></div>
-    </li>
-    <li>
-      <span class="muted">2026 – present</span>
-      <div><h3>Founder<span>, <a href="https://priorcase.com">priorcase</a></span></h3><p class="muted">A search engine that finds past moments resembling the current market and shows what happened next, on the web, by API and for AI agents.</p></div>
-    </li>
-    <li>
-      <span class="muted">2026</span>
-      <div><h3>Head of AI<span>, Mofl Inc.</span></h3><p class="muted">Demand and price forecasting for fashion products, used daily to plan store allocation and markdowns.</p></div>
-    </li>
-    <li>
-      <span class="muted">2023 – 2026</span>
-      <div><h3>Researcher<span>, Kyung Hee University</span></h3><p class="muted">Modular federated learning for unstable wireless networks, and privacy-preserving video caching and delivery.</p></div>
-    </li>
-    <li>
-      <span class="muted">2021 – 2025</span>
-      <div><h3>Founder<span>, Paletters</span></h3><p class="muted">An augmented-reality camera platform for trying on and trading digital items, with generative models that run on the device.</p></div>
-    </li>
+  <ul>
+    <li><span>2026 – now</span><div><strong>Founder</strong>, <a href="https://reout.io">reout</a>. Automated trading of digital-asset futures with a public live record.</div></li>
+    <li><span>2026 – now</span><div><strong>Founder</strong>, <a href="https://priorcase.com">priorcase</a>. A search engine for past market situations.</div></li>
+    <li><span>2026</span><div><strong>Head of AI</strong>, Mofl Inc. Demand and price forecasting for fashion products.</div></li>
+    <li><span>2023 – 2026</span><div><strong>Researcher</strong>, Kyung Hee University. Federated learning for unstable wireless networks.</div></li>
+    <li><span>2021 – 2025</span><div><strong>Founder</strong>, Paletters. An augmented-reality camera for trying on digital items.</div></li>
   </ul>
 </section>
 
 <section>
   <h2>Education</h2>
-  <ul class="rows">
-    <li>
-      <span class="muted">2016 – 2027 (expected)</span>
-      <div><h3>Ph.D. in Electrical Engineering<span>, KAIST</span></h3><p class="muted">Thesis on unsupervised domain adaptation and generalization</p></div>
-    </li>
-    <li>
-      <span class="muted">2016</span>
-      <div><h3>M.S. in Electrical Engineering<span>, KAIST</span></h3></div>
-    </li>
-    <li>
-      <span class="muted">2014</span>
-      <div><h3>B.S. in Electrical Engineering<span>, KAIST</span></h3></div>
-    </li>
+  <ul>
+    <li><span>2016 – now</span><div><strong>Ph.D.</strong> in Electrical Engineering, KAIST</div></li>
+    <li><span>2016</span><div><strong>M.S.</strong> in Electrical Engineering, KAIST</div></li>
+    <li><span>2014</span><div><strong>B.S.</strong> in Electrical Engineering, KAIST</div></li>
   </ul>
 </section>
 </main>
 
-</div>
-<script src="lanes.js"></script>
 </body>
 </html>

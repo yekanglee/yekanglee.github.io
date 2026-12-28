@@ -1,50 +1,37 @@
-@font-face {
-  font-family: Geist; src: url(fonts/geist-latin.woff2) format("woff2");
-  font-weight: 100 900; font-display: swap;
-}
-:root { color-scheme: light; --ink: #1b1f27; --muted: #5d6472; --line: #e4e7ec; --link: #2f4f9e; }
+@font-face { font-family: Lato; src: url(fonts/lato-400-normal.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: Lato; src: url(fonts/lato-700-normal.woff2) format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: Lato; src: url(fonts/lato-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+:root { color-scheme: light; --ink: #000; --muted: #555; --link: #1772d0; }
 * { box-sizing: border-box; min-width: 0; }
-body { margin: 0; background: #fff; color: var(--ink); font: 16px/1.65 Geist, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
-.page { max-width: 808px; margin: 0 auto; padding: 88px 24px 96px; }
-h1, h2, h3, p, ul, figure { margin: 0; padding: 0; }
-ul { list-style: none; }
-a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 4px; }
-a:hover { color: var(--ink); }
+body { max-width: 848px; margin: 0 auto; padding: 48px 24px 72px; background: #fff; color: var(--ink); font: 15px/1.45 Lato, Verdana, Helvetica, sans-serif; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 img { display: block; max-width: 100%; height: auto; }
-.muted { color: var(--muted); }
-.muted strong { color: var(--ink); font-weight: 600; }
+strong { font-weight: 700; }
 
-header { display: flex; align-items: flex-start; gap: 48px; }
+header { display: flex; align-items: center; gap: 48px; }
 header > div { flex: 1; }
-h1 { font-size: 32px; font-weight: 600; line-height: 1.2; letter-spacing: -.025em; }
-.intro { margin: 24px 0 12px; }
-.photo { width: 160px; height: 192px; object-fit: cover; border-radius: 8px; }
-.links { display: flex; flex-wrap: wrap; gap: 2px 22px; margin-top: 14px; }
-.links a { display: inline-block; padding: 4px 0; }
+header p { margin-top: 12px; }
+h1 { font-size: 32px; font-weight: 400; line-height: 1.2; }
+.links { word-spacing: .2em; }
+.photo { flex: none; width: 230px; height: 230px; object-fit: cover; border-radius: 50%; }
 
-figure { margin-top: 52px; }
-.lanes { position: relative; height: 196px; }
-#lanes { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
-figcaption { margin-top: 14px; color: var(--muted); font-size: 14px; line-height: 1.5; }
-
-section { margin-top: 60px; }
-h2 { margin-bottom: 24px; padding-bottom: 10px; border-bottom: 1px solid var(--line); font-size: 19px; font-weight: 600; letter-spacing: -.01em; }
-article { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 28px; align-items: start; }
-article + article { margin-top: 44px; }
-h3 { margin-bottom: 6px; font-size: 17px; font-weight: 600; line-height: 1.4; text-wrap: balance; }
-h3 a { color: inherit; text-decoration: none; }
-h3 a:hover { color: var(--link); }
-article .links { margin-top: 6px; }
-.rows li { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 28px; margin-bottom: 20px; }
-.rows h3 { margin: 0; line-height: 1.55; font-size: 16px; }
-.rows h3 span { font-weight: 400; }
-.rows h3 a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; }
+section { margin-top: 44px; }
+h2 { margin-bottom: 10px; font-size: 22px; font-weight: 400; }
+article { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 28px; align-items: center; margin-top: 30px; }
+h3 { font-size: 16px; font-weight: 700; line-height: 1.35; }
+.about { margin-top: 8px; }
+ul { list-style: none; }
+li { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 16px; margin-top: 7px; }
+li span { color: var(--muted); white-space: nowrap; }
 
 @media (max-width: 600px) {
-  .page { padding-top: 48px; }
+  body { padding-top: 32px; }
   header { flex-direction: column-reverse; gap: 24px; }
-  article { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .thumb { max-width: 300px; }
-  .rows li { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .photo { width: 180px; height: 180px; }
+  article { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 36px; }
+  .thumb { max-width: 260px; }
+  li { grid-template-columns: 88px minmax(0, 1fr); gap: 12px; }
 }
