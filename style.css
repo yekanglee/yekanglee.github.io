@@ -1,9 +1,13 @@
 @font-face { font-family: Lato; src: url(fonts/lato-400-normal.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: Lato; src: url(fonts/lato-700-normal.woff2) format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: Lato; src: url(fonts/lato-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+/* Arial scaled to the width of Lato, so the text does not change size while Lato loads. */
+@font-face { font-family: "Lato Fallback"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Roboto"); font-weight: 400; font-style: normal; size-adjust: 98.7%; ascent-override: 100.0%; descent-override: 21.6%; line-gap-override: 0%; }
+@font-face { font-family: "Lato Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"); font-weight: 700; font-style: normal; size-adjust: 92.5%; ascent-override: 106.7%; descent-override: 23.0%; line-gap-override: 0%; }
+@font-face { font-family: "Lato Fallback"; src: local("Arial Italic"), local("Arial-ItalicMT"), local("Liberation Sans Italic"), local("Roboto Italic"); font-weight: 400; font-style: italic; size-adjust: 92.4%; ascent-override: 106.8%; descent-override: 23.1%; line-gap-override: 0%; }
 :root { color-scheme: light; --ink: #000; --muted: #555; --link: #1772d0; }
 * { box-sizing: border-box; min-width: 0; }
-body { max-width: 848px; margin: 0 auto; padding: 48px 24px 72px; background: #fff; color: var(--ink); font: 15px/1.45 Lato, Verdana, Helvetica, sans-serif; }
+body { max-width: 848px; margin: 0 auto; padding: 48px 24px 72px; background: #fff; color: var(--ink); font: 15px/1.45 Lato, "Lato Fallback", Arial, Helvetica, sans-serif; }
 h1, h2, h3, p, ul { margin: 0; padding: 0; }
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
